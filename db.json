@@ -1,0 +1,37 @@
+{
+services:[
+  {
+    "category": "Safety & Security Systems",
+    "slug": "safety-security-systems",
+    "services": [
+      { "name": "CCTV Installation", "slug": "cctv-installation", "desc": "High-definition surveillance systems for complete site coverage.", "price": 1300 },
+      { "name": "Fire Suppression Systems", "slug": "fire-suppression-systems", "desc": "Automatic fire detection and suppression solutions.", "price": 2000 },
+      { "name": "Access Control Systems", "slug": "access-control-systems", "desc": "Restrict and monitor access to sensitive areas.", "price": 950 },
+      { "name": "Intrusion Alarms", "slug": "intrusion-alarms", "desc": "Smart alarms for unauthorized entry alerts.", "price": 850 },
+      { "name": "Safety Signage Setup", "slug": "safety-signage-setup", "desc": "Install proper safety and hazard warning signs.", "price": 500 }
+    ]
+  },
+  {
+    "category": "Vehicle & Fleet Management",
+    "slug": "vehicle-fleet-management",
+    "services": [
+      { "name": "Fleet Tracking Systems", "slug": "fleet-tracking-systems", "desc": "Real-time tracking and analytics for your vehicle fleet.", "price": 1600 },
+      { "name": "Fuel Card Management", "slug": "fuel-card-management", "desc": "Smart fuel cards for controlled driver fuel access.", "price": 1000 },
+      { "name": "Maintenance Scheduling", "slug": "maintenance-scheduling", "desc": "Automated maintenance scheduling for fleet vehicles.", "price": 1200 },
+      { "name": "Telematics Integration", "slug": "telematics-integration", "desc": "Integrate GPS and performance data for better insights.", "price": 1400 },
+      { "name": "Driver Performance Analytics", "slug": "driver-performance-analytics", "desc": "Monitor and optimize driver performance for efficiency.", "price": 950 }
+    ]
+  },
+  {
+    "category": "Marketing & Branding",
+    "slug": "marketing-branding",
+    "services": [
+      { "name": "Brand Identity Design", "slug": "brand-identity-design", "desc": "Complete branding solutions including logo and color palette.", "price": 1200 },
+      { "name": "Promotional Campaigns", "slug": "promotional-campaigns", "desc": "Creative marketing campaigns to boost customer engagement.", "price": 900 },
+      { "name": "Website Development", "slug": "website-development", "desc": "Modern responsive websites for your station or company.", "price": 1500 },
+      { "name": "SEO & Online Marketing", "slug": "seo-online-marketing", "desc": "Optimize your digital presence for better reach.", "price": 1100 },
+      { "name": "Print Media Design", "slug": "print-media-design", "desc": "Design and printing of flyers, brochures, and banners.", "price": 700 }
+    ]
+  }
+]
+}
